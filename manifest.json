@@ -10,3 +10,14 @@
     "default_popup": "popup.html"
   }
 }
+{
+  "manifest_version": 3,
+  "name": "JARVIS AI",
+  "version": "1.0.0",
+  "description": "Your personal AI assistant.",
+  "permissions": [],
+  "action": {
+    "default_title": "Open JARVIS",
+    "default_popup": "popup.html"
+  }
+}
