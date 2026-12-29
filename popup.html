@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JARVIS AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="dashboard">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="status-dot"></span>
+        J.A.R.V.I.S.
+      </div>
+      <span class="system-status">SYSTEM ONLINE</span>
+    </header>
+
+    <section class="core-section">
+      <div class="core-ring">
+        <div class="core-inner">
+          <div class="core-center">
+            <span>J</span>
+          </div>
+        </div>
+      </div>
+
+      <h1>GOOD EVENING, SIR</h1>
+      <p class="subtitle" id="status">
+        All systems operational.
+      </p>
+    </section>
+
+    <section class="chat-section">
+      <div class="section-heading">COMMUNICATION TERMINAL</div>
+
+      <div id="chatMessages" class="chat-messages">
+        <div class="message jarvis-message">
+          Good evening, Sir. JARVIS systems are online.
+          How may I assist you?
+        </div>
+      </div>
+
+      <div class="input-area">
+        <input
+          id="userInput"
+          type="text"
+          placeholder="Enter a command..."
+          autocomplete="off"
+        >
+
+        <button id="sendBtn" title="Send message">➤</button>
+        <button id="micBtn" title="Voice input">🎙</button>
+      </div>
+    </section>
+
+    <footer>
+      JARVIS AI <span>•</span> VERSION 1.0
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
